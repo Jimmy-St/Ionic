@@ -1,0 +1,20 @@
+<ion-card>
+  <ion-card-header>
+    <ion-card-title>Círculo</ion-card-title>
+  </ion-card-header>
+  
+  <ion-card-content>
+    <ion-item>
+      <ion-label position="floating">Radio</ion-label>
+      <ion-input type="number" [(ngModel)]="radio"></ion-input>
+    </ion-item>
+    
+    <ion-button expand="block" (click)="calcular()">
+      Calcular Perímetro
+    </ion-button>
+    
+    <div *ngIf="perimetro !== null">
+      <p><strong>Perímetro:</strong> {{ perimetro | number:'1.2-2' }}</p>
+    </div>
+  </ion-card-content>
+</ion-card>
