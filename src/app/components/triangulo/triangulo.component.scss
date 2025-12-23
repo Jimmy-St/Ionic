@@ -1,0 +1,21 @@
+ion-card {
+  margin: 16px;
+}
+
+ion-img {
+  max-width: 200px;
+  margin: 16px auto;
+  display: block;
+}
+
+.resultado {
+  margin-top: 16px;
+  padding: 12px;
+  background-color: var(--ion-color-light);
+  border-radius: 8px;
+
+  p {
+    margin: 0;
+    font-size: 1.1em;
+  }
+}

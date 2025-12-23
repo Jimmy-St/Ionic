@@ -1,0 +1,36 @@
+<ion-card>
+  <ion-card-header>
+    <ion-card-title>Triángulo Escaleno</ion-card-title>
+    <ion-card-subtitle>Triángulo con lados desiguales</ion-card-subtitle>
+  </ion-card-header>
+
+  <ion-img src="https://img.freepik.com/vector-premium/plantilla-diseno-ilustracion-vectorial-icono-triangulo_827767-5500.jpg" alt="Triángulo Escaleno"></ion-img>
+  
+  <ion-card-content>
+    <p><strong>Información:</strong> Un triángulo escaleno tiene sus tres lados de longitudes diferentes.</p>
+    <p><strong>Fórmula del perímetro:</strong> P = a + b + c</p>
+    
+    <ion-item>
+      <ion-label position="floating">Lado A</ion-label>
+      <ion-input type="number" [(ngModel)]="ladoA"></ion-input>
+    </ion-item>
+    
+    <ion-item>
+      <ion-label position="floating">Lado B</ion-label>
+      <ion-input type="number" [(ngModel)]="ladoB"></ion-input>
+    </ion-item>
+    
+    <ion-item>
+      <ion-label position="floating">Lado C</ion-label>
+      <ion-input type="number" [(ngModel)]="ladoC"></ion-input>
+    </ion-item>
+    
+    <ion-button expand="block" (click)="calcular()">
+      Calcular Perímetro
+    </ion-button>
+    
+    <div *ngIf="perimetro !== null" class="resultado">
+      <p><strong>Perímetro:</strong> {{ perimetro | number:'1.2-2' }} unidades</p>
+    </div>
+  </ion-card-content>
+</ion-card>
